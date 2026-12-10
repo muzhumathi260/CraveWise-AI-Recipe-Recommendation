@@ -1,0 +1,39 @@
+You are a senior full-stack developer and UI/UX designer. Build and improve the project "CraveWise", a colourful, modern AI-based Recipe Recommendation System for a college mini-project titled "Designing a Recipe Recommendation System Using Association Rule Mining".
+
+IMPORTANT:
+- First inspect the existing index.html, style.css, app.js and README.md. Preserve working features.
+- Keep the project easy to run from VS Code.
+- Do not remove current functionality.
+- Make the UI polished, colourful, responsive and professional, with a fresh food-inspired palette (sage green, cream, coral, yellow), rounded cards, subtle animations, clean typography and attractive food visuals/emojis.
+- Do not use fake claims. Clearly distinguish demo/mock recommendations from a genuinely connected AI model.
+
+CORE FEATURES TO IMPLEMENT:
+1. User onboarding: choose food preference, allergies, cuisine preference, cooking skill and servings.
+2. Pantry manager: add/remove/search ingredients, quantities, expiry dates and low-stock indicators.
+3. Smart recommendations: rank recipes using Association Rule Mining. Prefer Apriori or FP-Growth if a suitable dataset is supplied. Calculate support, confidence and lift for frequent itemsets/rules. Explain why each recipe is recommended (e.g. "You have tomato + onion; these commonly appear with rice").
+4. Hybrid recommendation: combine association-rule confidence, ingredient coverage, user ratings/preferences and nutrition goals into a transparent score. Show score breakdown and recommendation explanation.
+5. Filters: vegetarian, vegan, non-vegetarian, high-protein, low-carb, gluten-free, dairy-free, cuisine, meal type, cooking time, budget and difficulty.
+6. Recipe details: ingredients with quantities, preparation time, servings, step-by-step instructions, nutrition estimate, allergen warnings, cuisine and difficulty.
+7. Smart substitutions: suggest alternatives for missing ingredients and dietary restrictions.
+8. Meal planner: plan breakfast/lunch/dinner for 7 days and generate a shopping list.
+9. Shopping list: tick off items, group by category and combine duplicate ingredients.
+10. Favourites, recently viewed recipes, ratings and feedback.
+11. "Surprise me" button, random recipe suggestion and "Use leftovers" mode.
+12. Dashboard: recipes recommended, pantry ingredients, saved recipes, estimated time saved and food-waste reduction estimate (label estimates clearly).
+13. Search and sorting by best match, fastest, easiest and highest rated.
+14. Accessibility: keyboard-friendly controls, visible focus, readable contrast and mobile responsiveness.
+15. Empty states, validation, loading states, toast notifications and graceful error handling.
+
+TECHNICAL / ALGORITHM REQUIREMENTS:
+- Keep frontend modular and readable.
+- If implementing backend, use Python Flask or FastAPI with a clear requirements.txt and simple run instructions.
+- Implement Apriori association rule mining with minimum support and confidence, or explain why FP-Growth is selected. Do not merely call ingredient-overlap ranking "Apriori".
+- Include a small sample transaction dataset and a clearly labelled sample recipe dataset.
+- Show support, confidence and lift for sample rules in an "How recommendations work" section.
+- Add unit tests for the recommendation algorithm.
+- If a real LLM API integration is added, use environment variables and a .env.example. Never hardcode API keys. The app must still run in demo mode without a key.
+- Clearly label nutrition values as estimates and never present them as medical advice.
+- Include README with exact VS Code setup/run instructions and project architecture.
+
+DELIVERABLE:
+Return a complete working project, not just snippets. Ensure all navigation, buttons, filters, modals and saved recipes work. Test the app, fix console errors, and explain which features are demo data versus actual ML/API functionality.
